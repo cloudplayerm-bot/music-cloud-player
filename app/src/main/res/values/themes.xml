@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<style name="Theme.MusicCloudPlayer" parent="Theme.MaterialComponents.NoActionBar">
+<item name="colorPrimary">@color/spotify_green</item><item name="colorOnPrimary">#000000</item>
+<item name="colorSecondary">@color/spotify_green_bright</item><item name="colorOnSecondary">#000000</item>
+<item name="colorSurface">@color/card</item><item name="colorOnSurface">#FFFFFF</item>
+<item name="android:windowBackground">@color/bg_black</item>
+<item name="android:statusBarColor">#000000</item><item name="android:navigationBarColor">#000000</item>
+<item name="android:windowLightStatusBar">false</item>
+<item name="android:fontFamily">sans</item>
+<item name="android:windowAnimationStyle">@style/WindowAnim</item>
+<item name="alertDialogTheme">@style/AlertDark</item>
+</style>
+<style name="WindowAnim"><item name="android:windowEnterAnimation">@anim/slide_in_right</item><item name="android:windowExitAnimation">@anim/slide_out_left</item></style>
+<style name="AlertDark" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+<item name="colorSurface">#282828</item><item name="colorOnSurface">#FFFFFF</item><item name="colorPrimary">@color/spotify_green_bright</item>
+</style>
+</resources>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#000000">
+<ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingBottom="118dp">
+<LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:paddingHorizontal="20dp" android:paddingTop="18dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+<ImageView android:id="@+id/btnBack" android:src="@drawable/ic_back" android:layout_width="32dp" android:layout_height="32dp" android:padding="4dp" android:clickable="true" android:focusable="true" android:contentDescription="Voltar"/>
+<TextView android:id="@+id/txtTitle" android:text="Ajustes" android:textColor="#FFFFFF" android:textSize="26sp" android:textStyle="bold" android:layout_marginStart="12dp" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"/>
+<ImageView android:src="@drawable/ic_logo" android:layout_width="36dp" android:layout_height="36dp" android:contentDescription="Music Cloud"/>
+</LinearLayout>
+
+<TextView android:text="Fontes das músicas" android:textColor="#FFFFFF" android:textSize="18sp" android:textStyle="bold" android:layout_marginHorizontal="20dp" android:layout_marginTop="24dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_card" android:padding="18dp" android:layout_marginHorizontal="20dp" android:layout_marginTop="12dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+<TextView android:text="Google Drive" android:textColor="#FFFFFF" android:textSize="17sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:id="@+id/txtDriveStatus" android:text="Não conectado" android:textColor="#B3B3B3" android:textSize="14sp" android:layout_marginTop="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<LinearLayout android:orientation="horizontal" android:layout_marginTop="14dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+<com.google.android.material.button.MaterialButton android:id="@+id/btnDriveConnect" xmlns:app="http://schemas.android.com/apk/res-auto" android:text="Conectar" android:textColor="#000000" android:textStyle="bold" android:textAllCaps="false" app:backgroundTint="#1ED760" app:cornerRadius="22dp" android:layout_width="0dp" android:layout_weight="1" android:layout_height="46dp"/>
+<com.google.android.material.button.MaterialButton android:id="@+id/btnDriveSwitch" xmlns:app="http://schemas.android.com/apk/res-auto" android:text="Trocar conta" android:textColor="#FFFFFF" android:textAllCaps="false" app:backgroundTint="#282828" app:cornerRadius="22dp" android:layout_marginStart="10dp" android:layout_width="0dp" android:layout_weight="1" android:layout_height="46dp"/>
+</LinearLayout>
+<com.google.android.material.button.MaterialButton android:id="@+id/btnDriveDisconnect" xmlns:app="http://schemas.android.com/apk/res-auto" android:text="Desconectar Google Drive" android:textColor="#FF6B6B" android:textAllCaps="false" app:backgroundTint="#282828" app:cornerRadius="22dp" android:layout_marginTop="10dp" android:layout_width="match_parent" android:layout_height="46dp"/>
+</LinearLayout>
+<LinearLayout android:id="@+id/btnDropboxSettings" android:orientation="horizontal" android:gravity="center_vertical" android:background="@drawable/bg_card_ripple" android:padding="18dp" android:layout_marginHorizontal="20dp" android:layout_marginTop="12dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:clickable="true" android:focusable="true">
+<FrameLayout android:background="@drawable/bg_album_1" android:layout_width="50dp" android:layout_height="50dp"><ImageView android:src="@drawable/ic_cloud" android:layout_width="26dp" android:layout_height="26dp" android:layout_gravity="center" android:contentDescription="Dropbox"/></FrameLayout>
+<LinearLayout android:orientation="vertical" android:layout_marginStart="14dp" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content">
+<TextView android:text="Dropbox" android:textColor="#FFFFFF" android:textSize="17sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:text="Em breve" android:textColor="#B3B3B3" android:textSize="13sp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+</LinearLayout>
+<ImageView android:src="@drawable/ic_chevron" android:layout_width="26dp" android:layout_height="26dp" android:contentDescription="Abrir"/>
+</LinearLayout><LinearLayout android:id="@+id/btnOfflineSettings" android:orientation="horizontal" android:gravity="center_vertical" android:background="@drawable/bg_card_ripple" android:padding="18dp" android:layout_marginHorizontal="20dp" android:layout_marginTop="12dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:clickable="true" android:focusable="true">
+<FrameLayout android:background="@drawable/bg_album_1" android:layout_width="50dp" android:layout_height="50dp"><ImageView android:src="@drawable/ic_folder" android:layout_width="26dp" android:layout_height="26dp" android:layout_gravity="center" android:contentDescription="Baixadas / Offline"/></FrameLayout>
+<LinearLayout android:orientation="vertical" android:layout_marginStart="14dp" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content">
+<TextView android:text="Baixadas / Offline" android:textColor="#FFFFFF" android:textSize="17sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:text="Abrir músicas salvas no aparelho" android:textColor="#B3B3B3" android:textSize="13sp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+</LinearLayout>
+<ImageView android:src="@drawable/ic_chevron" android:layout_width="26dp" android:layout_height="26dp" android:contentDescription="Abrir"/>
+</LinearLayout>
+<TextView android:id="@+id/txtStorage" android:text="" android:textColor="#B3B3B3" android:textSize="13sp" android:layout_marginHorizontal="20dp" android:layout_marginTop="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:text="Preferências" android:textColor="#FFFFFF" android:textSize="18sp" android:textStyle="bold" android:layout_marginHorizontal="20dp" android:layout_marginTop="28dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:background="@drawable/bg_card" android:padding="18dp" android:layout_marginHorizontal="20dp" android:layout_marginTop="12dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+<LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content">
+<TextView android:text="Animações" android:textColor="#FFFFFF" android:textSize="16sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:text="Transições e movimentos do aplicativo" android:textColor="#B3B3B3" android:textSize="13sp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+</LinearLayout>
+<Switch android:id="@+id/switchAnimations" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+</LinearLayout><LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:background="@drawable/bg_card" android:padding="18dp" android:layout_marginHorizontal="20dp" android:layout_marginTop="12dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+<LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content">
+<TextView android:text="Baixar só no Wi-Fi" android:textColor="#FFFFFF" android:textSize="16sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:text="Evita gastar dados móveis nos downloads" android:textColor="#B3B3B3" android:textSize="13sp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+</LinearLayout>
+<Switch android:id="@+id/switchWifiOnly" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+</LinearLayout><LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:background="@drawable/bg_card" android:padding="18dp" android:layout_marginHorizontal="20dp" android:layout_marginTop="12dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+<LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content">
+<TextView android:text="Tocar baixada quando existir" android:textColor="#FFFFFF" android:textSize="16sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:text="Usa o arquivo do aparelho em vez da nuvem" android:textColor="#B3B3B3" android:textSize="13sp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+</LinearLayout>
+<Switch android:id="@+id/switchPreferDownloaded" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+</LinearLayout>
+<LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:background="@drawable/bg_card" android:padding="18dp" android:layout_marginHorizontal="20dp" android:layout_marginTop="12dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+<LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content">
+<TextView android:text="Buscar letra automaticamente" android:textColor="#FFFFFF" android:textSize="16sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:text="Ao abrir a letra sem letra salva, busca sincronizada (karaokê) só no Wi-Fi" android:textColor="#B3B3B3" android:textSize="13sp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+</LinearLayout>
+<Switch android:id="@+id/switchAutoLyrics" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+</LinearLayout>
+<TextView android:text="Qualidade: as músicas tocam no arquivo original do Drive, sem compressão do app." android:textColor="#B3B3B3" android:textSize="13sp" android:layout_marginHorizontal="20dp" android:layout_marginTop="16dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:text="Atualizações" android:textColor="#FFFFFF" android:textSize="18sp" android:textStyle="bold" android:layout_marginHorizontal="20dp" android:layout_marginTop="28dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_card" android:padding="18dp" android:layout_marginHorizontal="20dp" android:layout_marginTop="12dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+<TextView android:text="Music Cloud Player" android:textColor="#FFFFFF" android:textSize="16sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:text="Procura uma versão nova e instala por cima, mantendo login, favoritos e downloads." android:textColor="#B3B3B3" android:textSize="13sp" android:layout_marginTop="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<com.google.android.material.button.MaterialButton android:id="@+id/btnCheckUpdate" xmlns:app="http://schemas.android.com/apk/res-auto" android:text="Verificar atualização" android:textColor="#000000" android:textStyle="bold" android:textAllCaps="false" app:backgroundTint="#1ED760" app:cornerRadius="22dp" android:layout_marginTop="14dp" android:layout_width="match_parent" android:layout_height="46dp"/>
+</LinearLayout>
+<com.google.android.material.button.MaterialButton android:id="@+id/btnClearDownloads" xmlns:app="http://schemas.android.com/apk/res-auto" android:text="Apagar músicas baixadas" android:textColor="#FF6B6B" android:textAllCaps="false" app:backgroundTint="#282828" app:cornerRadius="24dp" android:layout_marginHorizontal="20dp" android:layout_marginTop="20dp" android:layout_width="match_parent" android:layout_height="50dp"/>
+
+</LinearLayout></ScrollView>
+<include layout="@layout/mini_player" android:layout_gravity="bottom" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</FrameLayout>

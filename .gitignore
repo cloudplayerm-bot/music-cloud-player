@@ -1,0 +1,36 @@
+# Assinatura — nunca versionar a chave nem as senhas
+*.jks
+*.keystore
+signing.properties
+keystore.properties
+
+# Configuração local da máquina
+local.properties
+
+# Build
+.gradle/
+build/
+app/build/
+*/build/
+.cxx/
+captures/
+
+# Artefatos gerados
+*.apk
+*.aab
+*.apks
+*.idsig
+*.dex
+*.class
+
+# IDE
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db

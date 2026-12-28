@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal" android:gravity="center_vertical"
+    android:paddingHorizontal="20dp" android:paddingVertical="9dp"
+    android:background="?attr/selectableItemBackground"
+    android:layout_width="match_parent" android:layout_height="wrap_content">
+    <FrameLayout android:id="@+id/albumThumb" android:background="@drawable/bg_album_1"
+        android:layout_width="52dp" android:layout_height="52dp">
+        <ImageView android:id="@+id/imgCover" android:visibility="gone" android:scaleType="centerCrop"
+            android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="Capa" />
+        <ImageView android:id="@+id/imgThumbIcon" android:src="@drawable/ic_music" android:layout_width="26dp" android:layout_height="26dp"
+            android:layout_gravity="center" android:contentDescription="Capa" />
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:layout_marginStart="14dp"
+        android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content">
+        <TextView android:id="@+id/txtTrackTitle" android:textColor="#FFFFFF" android:textSize="16sp"
+            android:singleLine="true" android:ellipsize="end"
+            android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/txtTrackSubtitle" android:textColor="#B3B3B3" android:textSize="13sp"
+            android:singleLine="true" android:ellipsize="end"
+            android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/txtGenre" android:textColor="#1ED760" android:textSize="12sp"
+            android:textStyle="bold" android:singleLine="true" android:ellipsize="end"
+            android:clickable="true" android:focusable="true" android:paddingVertical="2dp"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <TextView android:id="@+id/btnFavorite" android:text="♡" android:textColor="#B3B3B3" android:textSize="22sp"
+        android:gravity="center" android:clickable="true" android:focusable="true"
+        android:layout_width="44dp" android:layout_height="48dp" />
+    <TextView android:id="@+id/btnDownload" android:text="⬇" android:textColor="#B3B3B3" android:textSize="20sp"
+        android:gravity="center" android:clickable="true" android:focusable="true"
+        android:layout_width="48dp" android:layout_height="48dp" />
+    <TextView android:id="@+id/txtPlaying" android:text="▶" android:textColor="#1ED760" android:textSize="16sp"
+        android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>
